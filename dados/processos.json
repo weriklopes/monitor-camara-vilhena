@@ -1,0 +1,11 @@
+{
+    "ultima_atualizacao": "19/12/2026",
+    "processos": [{
+    "vereador": "Nome Completo do Vereador",
+    "numero_processo": "0000000-00.2026.8.22.0014",
+    "tribunal": "TJRO - Comarca de Vilhena",
+    "assunto": "Descrição objetiva do assunto",
+    "status": "Em andamento",
+    "link_oficial": "https://pje.tjro.jus.br/"
+}]
+}

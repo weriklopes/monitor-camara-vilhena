@@ -1,0 +1,12 @@
+{
+    "ultima_atualizacao": "19/12/2026",
+    "gastos": [{
+    "vereador": "Nome do Vereador",
+    "salario_bruto": 0.00,
+    "salario_liquido": 0.00,
+    "diarias_ano": 0.00,
+    "gastos_gabinete": 0.00,
+    "mes_referencia": "Dezembro/2026",
+    "link_oficial": "https://vilhena.ro.leg.br/"
+}]
+}

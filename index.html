@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monitor da Câmara - Vilhena/RO</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>🏛️ Monitor Cívico — Câmara de Vilhena/RO</h1>
+            <p>Acompanhe vereadores, projetos, presença, diárias, votações, notícias e ranking de gastos em 3D.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <nav class="tabs">
+            <button class="tab-btn active" data-tab="aba-vereadores">👥 Vereadores</button>
+            <button class="tab-btn" data-tab="aba-processos">⚖️ Ações Judiciais & Consulta</button>
+            <button class="tab-btn" data-tab="aba-gastos">💰 Gastos & Salários</button>
+            <button class="tab-btn" data-tab="aba-ranking">🏆 Ranking & Mapa 3D</button>
+            <button class="tab-btn" data-tab="aba-votacoes">🗳️ Votações em Destaque</button>
+            <button class="tab-btn" data-tab="aba-noticias">📰 Notícias Recentes</button>
+        </nav>
+
+        <!-- ABA 1: VEREADORES -->
+        <section id="aba-vereadores" class="tab-content active">
+            <div class="filtros">
+                <input type="text" id="busca-vereador" placeholder="🔍 Buscar vereador por nome ou partido...">
+            </div>
+            <div id="lista-vereadores" class="grid-vereadores"></div>
+        </section>
+
+        <!-- ABA 2: AÇÕES JUDICIAIS -->
+        <section id="aba-processos" class="tab-content">
+            <div class="aviso-legal">
+                <strong>⚖️ Nota de Transparência</strong>
+                <p>Os links abaixo direcionam para os portais oficiais de consulta pública do Poder Judiciário e do Ministério Público.</p>
+            </div>
+
+            <div class="secao-box">
+                <h3>🔎 Portais Oficiais de Consulta Pública</h3>
+                <p class="subtexto">Pesquise processos diretamente nos sites oficiais:</p>
+
+                <div class="grid-tribunais">
+                    <a href="https://www.tjro.jus.br/" target="_blank" rel="noopener noreferrer" class="card-tribunal">
+                        <strong>TJRO — Tribunal de Justiça</strong>
+                        <span>Consulta de processos estaduais de Rondônia</span>
+                        <small>Acessar portal ↗</small>
+                    </a>
+                    <a href="https://www.mpro.mp.br/" target="_blank" rel="noopener noreferrer" class="card-tribunal">
+                        <strong>MPRO — Ministério Público</strong>
+                        <span>Inquéritos civis e ações de improbidade</span>
+                        <small>Acessar portal ↗</small>
+                    </a>
+                    <a href="https://www.tce.ro.gov.br/" target="_blank" rel="noopener noreferrer" class="card-tribunal">
+                        <strong>TCE-RO — Tribunal de Contas</strong>
+                        <span>Auditorias, contas públicas e fiscalização</span>
+                        <small>Acessar portal ↗</small>
+                    </a>
+                </div>
+            </div>
+
+            <div class="secao-box" style="margin-top: 20px;">
+                <div class="cabecalho-processos">
+                    <h3>📄 Registros Cadastrados</h3>
+                    <span id="atualizacao-processos" class="badge-data"></span>
+                </div>
+                <div id="lista-processos" class="lista-processos"></div>
+            </div>
+        </section>
+
+        <!-- ABA 3: GASTOS E SALÁRIOS -->
+        <section id="aba-gastos" class="tab-content">
+            <div class="aviso-legal">
+                <strong>💰 Nota sobre Dinheiro Público</strong>
+                <p>Os valores exibidos abaixo refletem dados oficiais do Portal da Transparência da Câmara Municipal de Vilhena (diárias de viagem, subsídios e despesas de gabinete).</p>
+            </div>
+
+            <div class="secao-box">
+                <h3>🔎 Consultar Portal da Transparência</h3>
+                <p class="subtexto">Acesse diretamente os relatórios públicos oficiais:</p>
+
+                <div class="grid-tribunais">
+                    <a href="https://vilhena.ro.leg.br/" target="_blank" rel="noopener noreferrer" class="card-tribunal">
+                        <strong>Portal Oficial — Câmara de Vilhena</strong>
+                        <span>Acesso à transparência, licitações e relatórios de gestão</span>
+                        <small>Acessar portal ↗</small>
+                    </a>
+                    <a href="https://transparencia.vilhena.ro.gov.br/" target="_blank" rel="noopener noreferrer" class="card-tribunal">
+                        <strong>Portal da Transparência (Município)</strong>
+                        <span>Receitas, despesas e consultas públicas municipais</span>
+                        <small>Acessar portal ↗</small>
+                    </a>
+                </div>
+            </div>
+
+            <div class="secao-box" style="margin-top: 20px;">
+                <div class="cabecalho-processos">
+                    <h3>📊 Resumo de Gastos Registrados</h3>
+                    <span id="atualizacao-gastos" class="badge-data"></span>
+                </div>
+
+                <div class="resumo-geral" id="resumo-gastos" style="margin-top: 15px;"></div>
+
+                <div class="filtros" style="margin-top: 12px;">
+                    <input type="text" id="busca-gasto" placeholder="🔍 Filtrar vereador, função ou lotação...">
+                </div>
+
+                <div id="lista-gastos" class="lista-gastos"></div>
+            </div>
+        </section>
+
+        <!-- ABA 4: RANKING & MAPA 3D -->
+        <section id="aba-ranking" class="tab-content">
+            <div class="aviso-legal">
+                <strong>🏆 Ranking de Gastos & Mapa 3D Interativo</strong>
+                <p>Visualize quem mais gastou com diárias nos últimos dias ou no acumulado do ano. Arraste o palco 3D com o mouse (ou use os controles abaixo) para girar a visualização.</p>
+            </div>
+
+            <div class="secao-box">
+                <div class="cabecalho-processos">
+                    <h3>🧊 Mapa 3D de Maiores Gastos</h3>
+                    <span id="atualizacao-ranking" class="badge-data"></span>
+                </div>
+
+                <div class="filtros-ranking">
+                    <div class="grupo-filtro">
+                        <label for="filtro-periodo">Período:</label>
+                        <select id="filtro-periodo">
+                            <option value="30">Últimos 30 dias (diárias)</option>
+                            <option value="90">Últimos 90 dias (diárias)</option>
+                            <option value="365" selected>Todo o ano (acumulado)</option>
+                        </select>
+                    </div>
+                    <div class="grupo-filtro">
+                        <label for="filtro-metrica">Métrica:</label>
+                        <select id="filtro-metrica">
+                            <option value="diarias">Apenas Diárias</option>
+                            <option value="extras">Diárias + Gabinete</option>
+                            <option value="total">Total (Salário + Diárias + Gabinete)</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="controles-3d">
+                    <label>Giro Horizontal: <input type="range" id="rot-y" min="-60" max="60" value="-24"></label>
+                    <label>Inclinação: <input type="range" id="rot-x" min="5" max="55" value="22"></label>
+                    <button type="button" id="reset-3d" class="btn-secundario">Resetar câmera</button>
+                </div>
+
+                <div id="palco-3d-wrapper" class="palco-3d-wrapper">
+                    <div id="cena-3d" class="cena-3d">
+                        <div class="base-3d"></div>
+                        <div id="barras-3d" class="barras-3d"></div>
+                    </div>
+                </div>
+                <p id="legenda-3d" class="subtexto" style="text-align:center; margin-top:10px;">Passe o mouse sobre uma barra 3D para destacar o valor.</p>
+            </div>
+
+            <div class="secao-box" style="margin-top: 20px;">
+                <h3>📋 Ranking Completo (Top 15)</h3>
+                <div id="tabela-ranking" class="lista-ranking"></div>
+            </div>
+        </section>
+
+        <!-- ABA 5: VOTAÇÕES EM DESTAQUE -->
+        <section id="aba-votacoes" class="tab-content">
+            <div class="aviso-legal">
+                <strong>🗳️ Transparência nas Votações</strong>
+                <p>Acompanhe o placar e a posição individual de cada vereador em projetos de alto impacto para Vilhena. Confira sempre a ata oficial ou o registro no SAPL.</p>
+            </div>
+
+            <div class="secao-box">
+                <div class="cabecalho-processos">
+                    <h3>📋 Votações Nominais Registradas</h3>
+                    <span id="atualizacao-votacoes" class="badge-data"></span>
+                </div>
+
+                <div class="filtros" style="margin-top: 12px;">
+                    <input type="text" id="busca-votacao" placeholder="🔍 Buscar por projeto, tema ou nome do vereador...">
+                </div>
+
+                <div id="lista-votacoes" class="lista-votacoes"></div>
+            </div>
+        </section>
+
+        <!-- ABA 6: NOTÍCIAS RECENTES -->
+        <section id="aba-noticias" class="tab-content">
+            <div class="aviso-legal">
+                <strong>📰 Notícias e Informações Extras</strong>
+                <p>Busca automatizada de matérias e menções públicas sobre cada vereador de Vilhena em portais de notícias indexados pelo Google News.</p>
+            </div>
+
+            <div class="secao-box">
+                <div class="cabecalho-processos">
+                    <h3>🗞️ Notícias por Vereador</h3>
+                    <span id="atualizacao-noticias" class="badge-data"></span>
+                </div>
+
+                <div class="filtros" style="margin-top: 12px;">
+                    <input type="text" id="busca-noticia" placeholder="🔍 Buscar por nome do vereador, título ou portal...">
+                </div>
+
+                <div id="lista-noticias" class="lista-noticias"></div>
+            </div>
+        </section>
+    </main>
+
+    <!-- MODAL DE DETALHES DO VEREADOR -->
+    <div id="modal-vereador" class="modal">
+        <div class="modal-conteudo">
+            <button id="fechar-modal" class="fechar-modal">&times;</button>
+            <div id="conteudo-modal"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,426 @@
+{
+    "ultima_atualizacao": "19/12/2026 18:26:24",
+    "fonte": "Câmara Municipal de Vilhena - SAPL / Portal da Transparência",
+    "vereadores": [
+        {
+            "id": 121,
+            "nome": "Dr. Celso",
+            "partido": "PL",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/121/dr_celso_34.jpg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/121/",
+            "projetos_apresentados": 310,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Complementar nº 451 de 2026",
+                    "data": "2026-07-06",
+                    "ementa": "Dispõe sobre a execução equitativa, a transparência e rastreabilidade dos recursos transferidos por emendas impositivas parlamentares ao orçamento do Município e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5942/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7338 de 2026",
+                    "data": "2026-01-30",
+                    "ementa": "Institui o Programa de acolhimento e cuidado da saúde mental materna e do luto parental e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5306/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7406 de 2026",
+                    "data": "2026-04-01",
+                    "ementa": "Institui o Programa de Atendimento Domiciliar de Saúde para Pessoas com Transtorno do Espectro Autista.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5536/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7408 de 2026",
+                    "data": "2026-04-02",
+                    "ementa": "Institui o Programa Guardiões do Meio Ambiente.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5538/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7468 de 2026",
+                    "data": "2026-05-18",
+                    "ementa": "Estabelece critérios de integridade e proteção integral no âmbito das parcerias celebradas com organizações da sociedade civil que desenvolvam atividades destinadas ao atendimento de crianças e adolescentes, e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5712/"
+                }
+            ],
+            "presenca_sessoes": "100% (41/41)"
+        },
+        {
+            "id": 123,
+            "nome": "Jander Rocha",
+            "partido": "PODE",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/123/vereador_jander_rocha_rdz.jpg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/123/",
+            "projetos_apresentados": 250,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7448 de 2026",
+                    "data": "2026-05-05",
+                    "ementa": "Denomina Rua Ademir Libero Ceruti a atual Rua U e Rua 57, nos Setores 04 e 40 - BNH.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5661/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7464 de 2026",
+                    "data": "2026-05-14",
+                    "ementa": "Denomina Vereador Nego Moraes a Unidade de Pronto Atendimento - UPA 24h do Município de Vilhena.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5703/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7542 de 2026",
+                    "data": "2026-07-07",
+                    "ementa": "Dispõe sobre a fixação dos subsídios dos agentes políticos que especifica, e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5956/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7570 de 2026",
+                    "data": "2026-07-30",
+                    "ementa": "Denomina Rua Manoel José Ribeiro a atual Rua CV5-07, no Residencial Cidade Verde V.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/6049/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7573 de 2026",
+                    "data": "2026-07-30",
+                    "ementa": "NOVA EMENTA: Denomina Rua Professora Aidê Batista Possebon a atual Rua 8207, nos Residenciais Barão do Melgaço I, Barão do Melgaço II e Alto dos Parecis.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/6052/"
+                }
+            ],
+            "presenca_sessoes": "100% (41/41)"
+        },
+        {
+            "id": 130,
+            "nome": "Oziane Germiniano",
+            "partido": "União",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/130/whatsapp_image_2025-09-12_at_09.42.15.jpeg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/130/",
+            "projetos_apresentados": 160,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7499 de 2026",
+                    "data": "2026-06-03",
+                    "ementa": "Institui o Dia Municipal da Pessoa Surda e a Semana de Conscientização sobre a Inclusão da Pessoa Surda e da Pessoa com Deficiência Auditiva no Calendário Oficial de Eventos do Município.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5816/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7519 de 2026",
+                    "data": "2026-06-22",
+                    "ementa": "Institui a Política Municipal de Inclusão, Acessibilidade e Atendimento à Pessoa Surda e às Pessoas com Deficiência Auditiva no Município de Vilhena.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5868/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7542 de 2026",
+                    "data": "2026-07-07",
+                    "ementa": "Dispõe sobre a fixação dos subsídios dos agentes políticos que especifica, e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5956/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7594 de 2026",
+                    "data": "2026-08-12",
+                    "ementa": "Institui a Política Municipal de Segurança Pública e Defesa Social e estabelece diretrizes para a integração das ações de prevenção à violência, proteção da população e segurança viária.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/6103/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7607 de 2026",
+                    "data": "2026-08-28",
+                    "ementa": "Institui o Dia Municipal da Marcha para Jesus no Calendário Oficial do Município.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/6164/"
+                }
+            ],
+            "presenca_sessoes": "95% (39/41)"
+        },
+        {
+            "id": 124,
+            "nome": "Eliton Costa",
+            "partido": "REP",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/124/eliton_costa_rdz.jpg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/124/",
+            "projetos_apresentados": 131,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7366 de 2026",
+                    "data": "2026-02-23",
+                    "ementa": "Dispõe sobre a divulgação da demanda atendida e lista de espera por vagas em creches do Município.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5397/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7408 de 2026",
+                    "data": "2026-04-02",
+                    "ementa": "Institui o Programa Guardiões do Meio Ambiente.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5538/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7477 de 2026",
+                    "data": "2026-05-20",
+                    "ementa": "NOVA EMENTA: Dispõe sobre a obrigatoriedade de fixação de placa informativa em imóveis alugados pelo Município de Vilhena.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5756/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7496 de 2026",
+                    "data": "2026-06-02",
+                    "ementa": "Autoriza a realização de pinturas e decorações temáticas em vias públicas durante a Copa do Mundo FIFA.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5801/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7593 de 2026",
+                    "data": "2026-08-11",
+                    "ementa": "Institui no Município, a Semana Municipal de Educação e Cidadania Digital, destinada à conscientização sobre o uso seguro, responsável e consciente da internet, das plataformas digitais e dos jogos eletrônicos.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/6098/"
+                }
+            ],
+            "presenca_sessoes": "100% (41/41)"
+        },
+        {
+            "id": 125,
+            "nome": "Anderson Motorista",
+            "partido": "PODE",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/125/img_9918-aprimorado-nr-reduzido.jpg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/125/",
+            "projetos_apresentados": 117,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7542 de 2026",
+                    "data": "2026-07-07",
+                    "ementa": "Dispõe sobre a fixação dos subsídios dos agentes políticos que especifica, e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5956/"
+                },
+                {
+                    "titulo": "Projeto de Resolução nº 64 de 2026",
+                    "data": "2026-07-07",
+                    "ementa": "Fixa o subsídio dos Vereadores para a legislatura 2029/2032.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5955/"
+                },
+                {
+                    "titulo": "Indicação nº 772 de 2026",
+                    "data": "2026-01-06",
+                    "ementa": "INDICAÇÃO Nº 001/2026\r\nO Vereador que esta subscreve, no uso de suas atribuições legais e regimentais, indica ao Excelentíssimo Senhor Prefeito Municipal a implantação de uma pista de caminhada ao longo da Avenida Tancredo Neves, conectando a Avenida Presidente Nasser à Avenida Melvin Jones, com pista contínua, calçadas acessíveis, iluminação adequada, sinalização para pedestres e arborização.\r\nA proposta tem como objetivo integrar duas importantes avenidas do município por meio da mobilidade ativa. O trajeto incentivará a prática regular de atividades físicas pela população. A implantação da pista de caminhada proporcionará mais segurança e conforto aos pedestres. A  iluminação pública e a sinalização contribuirão para a redução de acidentes.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5229/"
+                },
+                {
+                    "titulo": "Indicação nº 773 de 2026",
+                    "data": "2026-01-06",
+                    "ementa": "INDICAÇÃO Nº 002/2026\r\nO Vereador que esta subscreve, no uso de suas atribuições legais e regimentais, indica ao Excelentíssimo Senhor Prefeito Municipal  que seja realizado o reparo dos buracos existentes na Rua 830, no sentido da Avenida Brigadeiro Eduardo Gomes, tendo em vista os transtornos causados à população.                                                                       \r\nO buraco existente na referida via encontra-se em más condições, dificultando o tráfego e colocando em risco a segurança de motoristas e pedestres. A situação tem causado transtornos aos moradores e usuários da rua, além de danos a veículos. Assim, torna-se necessária a intervenção do poder público para garantir melhores condições de mobilidade e segurança no local.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5230/"
+                },
+                {
+                    "titulo": "Indicação nº 774 de 2026",
+                    "data": "2026-01-06",
+                    "ementa": "INDICAÇÃO Nº 003/2026\r\nO Vereador que esta subscreve, no uso de suas atribuições legais e regimentais, INDICA Excelentíssimo Senhor Prefeito Municipal de Vilhena, que determine ao setor competente da Prefeitura Municipal a realização de operação tapa-buracos na Avenida Brigadeiro Eduardo Gomes, lado par da via, tendo como ponto de referência o Restaurante da Dona Sônia.\r\nA presente indicação se faz necessária em razão das más condições do pavimento no trecho mencionado, onde os buracos e valas existentes têm provocado dificuldades no tráfego, riscos de acidentes, além de danos aos veículos que transitam diariamente pelo local.\r\nA Avenida Brigadeiro Eduardo Gomes é uma via de grande fluxo de veículos, sendo fundamental a intervenção do Poder Público para garantir segurança, mobilidade urbana e melhores condições de trafegabilidade.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5231/"
+                }
+            ],
+            "presenca_sessoes": "100% (41/41)"
+        },
+        {
+            "id": 118,
+            "nome": "Nica Cabo João",
+            "partido": "PODE",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/118/nica.jpeg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/118/",
+            "projetos_apresentados": 111,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6901 de 2024",
+                    "data": "2024-03-01",
+                    "ementa": "Denomina Praça Pública Jasmim Sadika Mohamed Hussein o equipamento público localizado entre a Rua Augusto Nicolielo e a Rua 717, no Setor 07, Bairro Bodanese.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3632/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6955 de 2024",
+                    "data": "2024-04-19",
+                    "ementa": "Autoriza o Poder Executivo a contratar operação de crédito com o Banco do Brasil S.A., até o valor de R$ 35.000.000,00 (trinta e cinco milhões de reais), para investimentos na área de educação, modernização da gestão, mobilidade urbana, saneamento básico e infraestrutura.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3764/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6985 de 2024",
+                    "data": "2024-06-10",
+                    "ementa": "Autoriza o Município a fornecer aos pacientes acamados em tratamento de saúde domiciliar o kit regulador de pressão de oxigênio.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3864/"
+                },
+                {
+                    "titulo": "Projeto de Resolução nº 54 de 2024",
+                    "data": "2024-06-10",
+                    "ementa": "Fixa o subsídio dos Vereadores para a Legislatura 2025/2028 e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3863/"
+                },
+                {
+                    "titulo": "Moção nº 5 de 2024",
+                    "data": "2024-07-30",
+                    "ementa": "Aplaude a Deputada Federal Silvia Cristina por viabilizar a instalação de uma extensão do Hospital do Amor em nosso Município.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3951/"
+                }
+            ],
+            "presenca_sessoes": "100% (41/41)"
+        },
+        {
+            "id": 131,
+            "nome": "Deiveson Gela",
+            "partido": "PODE",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/131/whatsapp_image_2026-04-10_at_10.40.04_Mt47N6H.jpeg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/131/",
+            "projetos_apresentados": 108,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7542 de 2026",
+                    "data": "2026-07-07",
+                    "ementa": "Dispõe sobre a fixação dos subsídios dos agentes políticos que especifica, e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5956/"
+                },
+                {
+                    "titulo": "Projeto de Resolução nº 64 de 2026",
+                    "data": "2026-07-07",
+                    "ementa": "Fixa o subsídio dos Vereadores para a legislatura 2029/2032.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5955/"
+                },
+                {
+                    "titulo": "Indicação nº 1009 de 2026",
+                    "data": "2026-04-10",
+                    "ementa": "INDICAÇÃO 001/2026 - O Vereador subscritor desta, na forma regimental, vem respeitosamente indicar ao Poder Executivo, por meio da Secretaria Municipal de Saúde – SEMUS, a aquisição e instalação de 03 (três) aparelhos de ar-condicionado de 60.000 BTUs para o Hospital Regional.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5562/"
+                },
+                {
+                    "titulo": "Indicação nº 1010 de 2026",
+                    "data": "2026-04-10",
+                    "ementa": "INDICAÇÃO 002/2026 - O Vereador subscritor desta, na forma regimental, vem respeitosamente indicar ao Poder Executivo, que determine à Secretaria Municipal de Obras e Serviços Públicos – SEMOSP que seja realizado reparo tapa-buraco na Avenida Rony de Castro Pereira, especificamente em frente ao portão de acesso da Câmara Municipal.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5563/"
+                },
+                {
+                    "titulo": "Indicação nº 1011 de 2026",
+                    "data": "2026-04-10",
+                    "ementa": "INDICAÇÃO 003/2026 - O Vereador subscritor desta, na forma regimental, vem respeitosamente indicar ao Poder Executivo Municipal através da SEMOSP, para que sejam adotadas as providências necessárias visando dar continuidade à construção das calçadas no Bairro Orleans, com atenção especial às vias no entorno da Escola Felipe Rocha.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5565/"
+                }
+            ],
+            "presenca_sessoes": "66% (27/41)"
+        },
+        {
+            "id": 112,
+            "nome": "Clerida Alves",
+            "partido": "AVANTE",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/112/clerida.jpeg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/112/",
+            "projetos_apresentados": 95,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6864 de 2024",
+                    "data": "2024-01-24",
+                    "ementa": "Denomina Praça Pública Abdalla Hassan Abdalla o Equipamento Público localizado no Setor 04, Quadra 111, Lote Urbano 01 no Bairro Jardim Eldorado.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3493/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6958 de 2024",
+                    "data": "2024-04-26",
+                    "ementa": "Denomina Rua Paulo Gonçalves Freitas a atual Rua 102-52, localizada entre a Rua 102-69 e a Avenida Rio Grande do Norte, no Residencial Cidade Verde IV.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3776/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6959 de 2024",
+                    "data": "2024-04-26",
+                    "ementa": "Denomina Rua Mariles de Castro Souza a atual Rua 102-53, localizada entre a Rua 102-69 e a Avenida Rio Grande do Norte, no Residencial Cidade Verde IV.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3777/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6960 de 2024",
+                    "data": "2024-04-26",
+                    "ementa": "Denomina Rua Aurilene Alves Aragão a atual Rua 102-51, localizada entre a Rua 102-69 e a Avenida Rio Grande do Norte, no Residencial Cidade Verde IV.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3778/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7035 de 2024",
+                    "data": "2024-08-19",
+                    "ementa": "Denomina Praça Pública Abdalla Hassan Abdalla, localizada no Setor 33, Quadra 34 , Lote 01 (Equipamento Público), no Bairro Jardim Social.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3989/"
+                }
+            ],
+            "presenca_sessoes": "100% (41/41)"
+        },
+        {
+            "id": 128,
+            "nome": "Amanda Areval",
+            "partido": "REP",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/128/foto_3x4_amanda_areval-2.png",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/128/",
+            "projetos_apresentados": 74,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7460 de 2026",
+                    "data": "2026-05-13",
+                    "ementa": "Denomina Escola Municipal de Educação Infantil Professora Neide Moretti Pereira o próprio público que especifica.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5692/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7463 de 2026",
+                    "data": "2026-05-14",
+                    "ementa": "Denomina Escola Municipal de Educação Infantil Professora Conceição de Almeida Santos o próprio público que especifica.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5704/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7512 de 2026",
+                    "data": "2026-06-15",
+                    "ementa": "Dispõe sobre o atendimento prioritário aos corretores de imóveis devidamente inscritos no Conselho Regional de Corretores de Imóveis - CRECI, no âmbito da Administração Pública do Município de Vilhena.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5853/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7558 de 2026",
+                    "data": "2026-07-13",
+                    "ementa": "NOVA EMENTA: Autoriza o Poder Executivo a instituir a Central Municipal de Interpretação e Tradução da Língua Brasileira de Sinais - Libras no Município de Vilhena.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/5992/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 7595 de 2026",
+                    "data": "2026-08-13",
+                    "ementa": "Fica o Poder Executivo autorizado a dispor sobre a vedação da nomeação, contratação, admissão e designação de pessoas condenadas por crimes praticados com violência doméstica e familiar contra a mulher para cargos, empregos e funções públicas no âmbito da administração pública do Município.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/6111/"
+                }
+            ],
+            "presenca_sessoes": "100% (41/41)"
+        },
+        {
+            "id": 110,
+            "nome": "Dhonatan Pagani",
+            "partido": "PSDB",
+            "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/110/pagani_2021.jpeg",
+            "ativo": true,
+            "link_oficial": "https://sapl.vilhena.ro.leg.br/parlamentar/110/",
+            "projetos_apresentados": 60,
+            "ultimos_projetos": [
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6887 de 2024",
+                    "data": "2024-02-08",
+                    "ementa": "Denomina Rua Luciano Alves Damascena a atual Rua 102-08, no Residencial Cidade Verde II.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3549/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6909 de 2024",
+                    "data": "2024-03-04",
+                    "ementa": "Denomina Rua Emerson Silveira Polhmann a atual Rua 102-23, localizada nos Residenciais Cidade Verde II e Cidade Verde III.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3646/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6667 de 2023",
+                    "data": "2023-04-19",
+                    "ementa": "Institui o Alerta para Resgate de Pessoas, estabelecendo a política municipal de contingência nas hipóteses de desaparecimento, rapto ou sequestro de crianças e adolescentes.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/2889/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6669 de 2023",
+                    "data": "2023-04-24",
+                    "ementa": "Dispõe sobre a autorização para realização de festas e eventos por particulares no Parque de Exposições Municipal e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/2891/"
+                },
+                {
+                    "titulo": "Projeto de Lei Ordinária nº 6764 de 2023",
+                    "data": "2023-09-11",
+                    "ementa": "Institui o Prêmio Esporte Municipal de Vilhena e dá outras providências.",
+                    "link": "https://sapl.vilhena.ro.leg.br/materia/3214/"
+                }
+            ],
+            "presenca_sessoes": "100% (41/41)"
+        }
+    ]
+}
