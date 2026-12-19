@@ -612,3 +612,39 @@ async function carregarNoticias() {
 
 document.getElementById('busca-noticia')?.addEventListener('input', renderizarNoticias);
 carregarNoticias();
+// =========================================
+// PWA & ALERTAS NO ANDROID
+// =========================================
+if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("./sw.js").catch(() => {});
+}
+
+async function verificarNovidades() {
+    try {
+        const resp = await fetch("./dados/noticias.json?t=" + Date.now());
+        if (!resp.ok) return;
+        const dados = await resp.json();
+        const novaData = dados.ultima_atualizacao;
+        const ultimaVista = localStorage.getItem("ultima_atualizacao_vista");
+
+        if (novaData && ultimaVista && novaData !== ultimaVista) {
+            if ("Notification" in window && Notification.permission === "granted") {
+                new Notification("🏛️ Novidade na Câmara de Vilhena!", {
+                    body: `Dados atualizados em ${novaData}. Toque para conferir.`,
+                    icon: "https://cdn-icons-png.flaticon.com/512/921/921347.png"
+                });
+            }
+        }
+        if (novaData) {
+            localStorage.setItem("ultima_atualizacao_vista", novaData);
+        }
+    } catch (e) {}
+}
+
+if ("Notification" in window && Notification.permission === "default") {
+    document.body.addEventListener("click", () => {
+        Notification.requestPermission();
+    }, { once: true });
+}
+
+verificarNovidades();
