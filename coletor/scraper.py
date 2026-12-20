@@ -92,48 +92,35 @@ def mapear_autores():
 
 
 def calcular_presencas(max_sessoes=30):
-    contagem = {}
-    total_sessoes = 0
-    endpoints = ["sessaoplenariapresenca", "presencaordemdia"]
-
+    """Lê diretamente os registros mais recentes de presença e agrupa por sessão."""
+    sessoes = {}
     try:
-        sessoes = get_paginado(
-            f"{BASE_URL}/sessao/sessaoplenaria/?ordering=-data_inicio&page_size={max_sessoes}",
-            max_paginas=1
+        registros = get_paginado(
+            f"{BASE_URL}/sessao/sessaoplenariapresenca/?ordering=-id&page_size=100",
+            max_paginas=10
         )
-        for s in sessoes:
-            sid = s.get("id")
-            if not sid:
+        for r in registros:
+            sid = r.get("sessao_plenaria")
+            pid = r.get("parlamentar")
+            if isinstance(sid, dict):
+                sid = sid.get("id")
+            if isinstance(pid, dict):
+                pid = pid.get("id")
+            if sid is None or pid is None:
                 continue
-            presentes_na_sessao = set()
-            for ep in endpoints:
-                try:
-                    resp = requests.get(
-                        f"{BASE_URL}/sessao/{ep}/?sessao_plenaria={sid}&page_size=100",
-                        headers=HEADERS,
-                        timeout=20
-                    )
-                    if resp.status_code != 200:
-                        continue
-                    dados = resp.json()
-                    registros = dados.get("results", dados if isinstance(dados, list) else [])
-                    for r in registros:
-                        pid = r.get("parlamentar")
-                        if isinstance(pid, dict):
-                            pid = pid.get("id")
-                        if pid is not None:
-                            presentes_na_sessao.add(pid)
-                    if presentes_na_sessao:
-                        break
-                except Exception:
-                    continue
-            if presentes_na_sessao:
-                total_sessoes += 1
-                for pid in presentes_na_sessao:
-                    contagem[pid] = contagem.get(pid, 0) + 1
+            if sid not in sessoes:
+                sessoes[sid] = set()
+            sessoes[sid].add(pid)
     except Exception as e:
         print(f"Aviso ao calcular presenças: {e}")
-    return contagem, total_sessoes
+
+    ultimas_sessoes_ids = sorted(sessoes.keys(), reverse=True)[:max_sessoes]
+    contagem = {}
+    for sid in ultimas_sessoes_ids:
+        for pid in sessoes[sid]:
+            contagem[pid] = contagem.get(pid, 0) + 1
+
+    return contagem, len(ultimas_sessoes_ids)
 
 
 def buscar_projetos_do_autor(autor_id, limite_ultimos=5):
