@@ -19,18 +19,23 @@ def get_paginado(url, max_paginas=5):
         if isinstance(dados, list):
             return dados
         resultados.extend(dados.get("results", []))
-        pagina_url = dados.get("pagination", {}).get("links", {}).get("next") or dados.get("next")
+        pagina_url = (
+            dados.get("pagination", {}).get("links", {}).get("next")
+            or dados.get("next")
+        )
         contador += 1
     return resultados
 
 
 def buscar_parlamentares():
     try:
-        # Tenta buscar apenas os em exercício
-        lista = get_paginado(f"{BASE_URL}/parlamentares/parlamentar/?ativo=true&page_size=100", max_paginas=3)
-        if not lista:
-            lista = get_paginado(f"{BASE_URL}/parlamentares/parlamentar/?page_size=100", max_paginas=3)
-        return lista
+        lista = get_paginado(
+            f"{BASE_URL}/parlamentares/parlamentar/?page_size=100",
+            max_paginas=3
+        )
+        # Filtra em Python apenas quem está ativo (caso o campo exista)
+        ativos = [p for p in lista if p.get("ativo") is not False]
+        return ativos if ativos else lista
     except Exception as e:
         print(f"Erro ao buscar parlamentares: {e}")
         return []
@@ -40,7 +45,10 @@ def mapear_autores():
     """No SAPL, projetos ficam vinculados a um 'autor_id' diferente do 'parlamentar_id'."""
     mapa_por_nome = {}
     try:
-        autores = get_paginado(f"{BASE_URL}/base/autor/?page_size=100", max_paginas=10)
+        autores = get_paginado(
+            f"{BASE_URL}/base/autor/?page_size=100",
+            max_paginas=10
+        )
         for a in autores:
             nome = (a.get("nome") or "").strip().lower()
             if nome:
@@ -54,12 +62,19 @@ def buscar_projetos_do_autor(autor_id, limite_ultimos=5):
     if not autor_id:
         return 0, []
     try:
-        url = f"{BASE_URL}/materia/materialegislativa/?autores={autor_id}&ordering=-data_apresentacao&page_size=20"
+        url = (
+            f"{BASE_URL}/materia/materialegislativa/"
+            f"?autores={autor_id}&ordering=-data_apresentacao&page_size=20"
+        )
         resp = requests.get(url, headers=HEADERS, timeout=25)
         resp.raise_for_status()
         dados = resp.json()
 
-        total = dados.get("pagination", {}).get("total_entries") or dados.get("count") or 0
+        total = (
+            dados.get("pagination", {}).get("total_entries")
+            or dados.get("count")
+            or 0
+        )
         itens = dados.get("results", [])
 
         ultimos = []
@@ -71,7 +86,10 @@ def buscar_projetos_do_autor(autor_id, limite_ultimos=5):
             ultimos.append({
                 "titulo": f"{titulo} ({data_ap})" if data_ap else titulo,
                 "ementa": ementa,
-                "link": f"https://sapl.vilhena.ro.leg.br/materia/{mid}" if mid else "https://sapl.vilhena.ro.leg.br/"
+                "link": (
+                    f"https://sapl.vilhena.ro.leg.br/materia/{mid}"
+                    if mid else "https://sapl.vilhena.ro.leg.br/"
+                )
             })
         return total, ultimos
     except Exception as e:
