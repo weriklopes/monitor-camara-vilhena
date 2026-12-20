@@ -50,7 +50,7 @@ jobs:
             curl -H "Title: Monitor Camara de Vilhena" \
                  -H "Priority: high" \
                  -H "Tags: bell,loudspeaker" \
-                 -H "Click: https://weriklopes.github.io/monitor-camara-vilhena/" \
+                 -H "Click: https://monitor-camara-vilhena.netlify.app/" \
                  -d "Novos dados, diarios ou noticias foram publicados! Toque para abrir o app." \
                  ntfy.sh/monitor-camara-vilhena-werik
           fi

@@ -58,6 +58,48 @@ def mapear_autores():
     return mapa_por_nome
 
 
+def calcular_presencas(max_sessoes=30):
+    """Calcula a percentagem de presença nas sessões plenárias mais recentes."""
+    contagem = {}
+    total_sessoes = 0
+    try:
+        sessoes = get_paginado(
+            f"{BASE_URL}/sessao/sessaoplenaria/?ordering=-data_inicio&page_size={max_sessoes}",
+            max_paginas=1
+        )
+        for s in sessoes:
+            sid = s.get("id")
+            if not sid:
+                continue
+            try:
+                resp = requests.get(
+                    f"{BASE_URL}/sessao/sessaoplenariapresenca/?sessao_plenaria={sid}&page_size=100",
+                    headers=HEADERS,
+                    timeout=20
+                )
+                if resp.status_code != 200:
+                    continue
+                dados = resp.json()
+                registros = dados.get("results", dados if isinstance(dados, list) else [])
+                if not registros:
+                    continue
+                total_sessoes += 1
+                presentes_na_sessao = set()
+                for r in registros:
+                    pid = r.get("parlamentar")
+                    if isinstance(pid, dict):
+                        pid = pid.get("id")
+                    if pid is not None:
+                        presentes_na_sessao.add(pid)
+                for pid in presentes_na_sessao:
+                    contagem[pid] = contagem.get(pid, 0) + 1
+            except Exception:
+                continue
+    except Exception as e:
+        print(f"Aviso ao calcular presenças: {e}")
+    return contagem, total_sessoes
+
+
 def buscar_projetos_do_autor(autor_id, limite_ultimos=5):
     if not autor_id:
         return 0, []
@@ -102,6 +144,10 @@ def main():
     parlamentares = buscar_parlamentares()
     mapa_autores = mapear_autores()
 
+    print("Calculando presença nas sessões plenárias recentes...")
+    contagem_presenca, total_sessoes = calcular_presencas(max_sessoes=30)
+    print(f" • Sessões analisadas com lista de presença: {total_sessoes}")
+
     vereadores = []
     for p in parlamentares:
         pid = p.get("id")
@@ -119,7 +165,13 @@ def main():
             or mapa_autores.get((p.get("nome_completo") or "").strip().lower())
         )
 
-        print(f" • {nome} (autor_id={autor_id})...")
+        if total_sessoes > 0:
+            pct = round((contagem_presenca.get(pid, 0) / total_sessoes) * 100)
+            presenca_str = f"{pct}%"
+        else:
+            presenca_str = "N/D"
+
+        print(f" • {nome} (autor_id={autor_id} | presença={presenca_str})...")
         total_projetos, ultimos_projetos = buscar_projetos_do_autor(autor_id)
 
         vereadores.append({
@@ -128,7 +180,7 @@ def main():
             "partido": partido,
             "foto": foto,
             "total_projetos": total_projetos,
-            "presenca": "N/D",
+            "presenca": presenca_str,
             "link_sapl": f"https://sapl.vilhena.ro.leg.br/parlamentar/{pid}",
             "ultimos_projetos": ultimos_projetos
         })
