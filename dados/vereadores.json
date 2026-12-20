@@ -1,10 +1,11 @@
 {
-    "ultima_atualizacao": "19/12/2026 21:53",
+    "ultima_atualizacao": "19/12/2026 21:57",
     "vereadores": [
         {
             "id": 128,
             "nome": "Amanda Areval",
-            "partido": "N/I",
+            "partido": "REP",
+            "partido_nome": "Republicanos",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/128/foto_3x4_amanda_areval-2.png",
             "total_projetos": 74,
             "presenca": "N/D",
@@ -40,7 +41,8 @@
         {
             "id": 125,
             "nome": "Anderson Motorista",
-            "partido": "N/I",
+            "partido": "PODE",
+            "partido_nome": "PODEMOS",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/125/img_9918-aprimorado-nr-reduzido.jpg",
             "total_projetos": 117,
             "presenca": "N/D",
@@ -76,7 +78,8 @@
         {
             "id": 112,
             "nome": "Clerida Alves",
-            "partido": "N/I",
+            "partido": "AVANTE",
+            "partido_nome": "Avante",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/112/clerida.jpeg",
             "total_projetos": 95,
             "presenca": "N/D",
@@ -112,7 +115,8 @@
         {
             "id": 131,
             "nome": "Deiveson Gela",
-            "partido": "N/I",
+            "partido": "PODE",
+            "partido_nome": "PODEMOS",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/131/whatsapp_image_2026-04-10_at_10.40.04_Mt47N6H.jpeg",
             "total_projetos": 108,
             "presenca": "N/D",
@@ -148,7 +152,8 @@
         {
             "id": 110,
             "nome": "Dhonatan Pagani",
-            "partido": "N/I",
+            "partido": "PSDB",
+            "partido_nome": "PARTIDO DA SOCIAL DEMOCRACIA BRASILEIRA",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/110/pagani_2021.jpeg",
             "total_projetos": 60,
             "presenca": "N/D",
@@ -184,7 +189,8 @@
         {
             "id": 121,
             "nome": "Dr. Celso",
-            "partido": "N/I",
+            "partido": "PL",
+            "partido_nome": "Partido Liberal",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/121/dr_celso_34.jpg",
             "total_projetos": 310,
             "presenca": "N/D",
@@ -220,7 +226,8 @@
         {
             "id": 124,
             "nome": "Eliton Costa",
-            "partido": "N/I",
+            "partido": "REP",
+            "partido_nome": "Republicanos",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/124/eliton_costa_rdz.jpg",
             "total_projetos": 131,
             "presenca": "N/D",
@@ -256,7 +263,8 @@
         {
             "id": 123,
             "nome": "Jander Rocha",
-            "partido": "N/I",
+            "partido": "PODE",
+            "partido_nome": "PODEMOS",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/123/vereador_jander_rocha_rdz.jpg",
             "total_projetos": 250,
             "presenca": "N/D",
@@ -292,7 +300,8 @@
         {
             "id": 118,
             "nome": "Nica Cabo João",
-            "partido": "N/I",
+            "partido": "PODE",
+            "partido_nome": "PODEMOS",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/118/nica.jpeg",
             "total_projetos": 111,
             "presenca": "N/D",
@@ -328,7 +337,8 @@
         {
             "id": 130,
             "nome": "Oziane Germiniano",
-            "partido": "N/I",
+            "partido": "União",
+            "partido_nome": "União Brasil",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/130/whatsapp_image_2025-09-12_at_09.42.15.jpeg",
             "total_projetos": 160,
             "presenca": "N/D",
@@ -364,7 +374,8 @@
         {
             "id": 113,
             "nome": "Pedrinho Sanches",
-            "partido": "N/I",
+            "partido": "PODE",
+            "partido_nome": "PODEMOS",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/113/pedrinho.jfif",
             "total_projetos": 0,
             "presenca": "N/D",
@@ -374,7 +385,8 @@
         {
             "id": 114,
             "nome": "Professora Vivian Repessold",
-            "partido": "N/I",
+            "partido": "PP",
+            "partido_nome": "PARTIDO PROGRESSISTA",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/114/vivian_repessold_anjnzF5.jpg",
             "total_projetos": 0,
             "presenca": "N/D",
@@ -384,7 +396,8 @@
         {
             "id": 9,
             "nome": "Ronildo Macedo",
-            "partido": "N/I",
+            "partido": "PV",
+            "partido_nome": "PARTIDO VERDE",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/9/5a5d7e0a-8cdd-4369-b27a-4e378390853b.jpeg",
             "total_projetos": 143,
             "presenca": "N/D",
@@ -420,7 +433,8 @@
         {
             "id": 127,
             "nome": "Rose Batista da Saúde",
-            "partido": "N/I",
+            "partido": "União",
+            "partido_nome": "União Brasil",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/127/foto_rose_-_branco_rdz.jpg",
             "total_projetos": 45,
             "presenca": "N/D",
@@ -456,7 +470,8 @@
         {
             "id": 6,
             "nome": "Samir Ali",
-            "partido": "N/I",
+            "partido": "MDB",
+            "partido_nome": "Movimento Democrático Brasileiro",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/6/14.samir_ali_rdz.jpg",
             "total_projetos": 295,
             "presenca": "N/D",
@@ -492,7 +507,8 @@
         {
             "id": 117,
             "nome": "Sargento Damassa",
-            "partido": "N/I",
+            "partido": "União",
+            "partido_nome": "União Brasil",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/117/damasceno.jpg",
             "total_projetos": 401,
             "presenca": "N/D",
@@ -528,7 +544,8 @@
         {
             "id": 126,
             "nome": "Silvano Pessoa",
-            "partido": "N/I",
+            "partido": "União",
+            "partido_nome": "União Brasil",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/126/foto_silvano_rdz.jpg",
             "total_projetos": 26,
             "presenca": "N/D",
@@ -564,7 +581,8 @@
         {
             "id": 120,
             "nome": "Toninho Gonçalves",
-            "partido": "N/I",
+            "partido": "PL",
+            "partido_nome": "Partido Liberal",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/120/whatsapp_image_2023-05-11_at_08.49.14.jpeg",
             "total_projetos": 101,
             "presenca": "N/D",
@@ -601,6 +619,7 @@
             "id": 46,
             "nome": "Valdir Bagattoli",
             "partido": "N/I",
+            "partido_nome": "N/I",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/46/valdir-bagatolli.jpg",
             "total_projetos": 0,
             "presenca": "N/D",
@@ -610,7 +629,8 @@
         {
             "id": 16,
             "nome": "Wilson Tabalipa",
-            "partido": "N/I",
+            "partido": "PL",
+            "partido_nome": "Partido Liberal",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/16/img_9254_rdz.jpg",
             "total_projetos": 284,
             "presenca": "N/D",
@@ -646,7 +666,8 @@
         {
             "id": 115,
             "nome": "Zeca da Discolândia",
-            "partido": "N/I",
+            "partido": "REP",
+            "partido_nome": "Republicanos",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/115/foto_zeca3666.png",
             "total_projetos": 135,
             "presenca": "N/D",
@@ -682,7 +703,8 @@
         {
             "id": 111,
             "nome": "Zezinho da Diságua",
-            "partido": "N/I",
+            "partido": "REP",
+            "partido_nome": "Republicanos",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/111/zezinho.jpeg",
             "total_projetos": 273,
             "presenca": "N/D",
@@ -718,7 +740,8 @@
         {
             "id": 119,
             "nome": "Zé Duda",
-            "partido": "N/I",
+            "partido": "REP",
+            "partido_nome": "Republicanos",
             "foto": "http://sapl.vilhena.ro.leg.br/media/sapl/public/parlamentar/119/ze-duda_QQX3X0P.jpg",
             "total_projetos": 584,
             "presenca": "N/D",

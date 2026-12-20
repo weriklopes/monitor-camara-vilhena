@@ -33,7 +33,6 @@ def buscar_parlamentares():
             f"{BASE_URL}/parlamentares/parlamentar/?page_size=100",
             max_paginas=3
         )
-        # Filtra em Python apenas quem está ativo (caso o campo exista)
         ativos = [p for p in lista if p.get("ativo") is not False]
         return ativos if ativos else lista
     except Exception as e:
@@ -41,14 +40,48 @@ def buscar_parlamentares():
         return []
 
 
+def mapear_partidos_atuais():
+    """Busca sigla e nome do partido mais recente de cada parlamentar via /parlamentares/filiacao/."""
+    mapa = {}
+    try:
+        partidos_raw = get_paginado(f"{BASE_URL}/parlamentares/partido/?page_size=100", max_paginas=2)
+        partidos_por_id = {
+            pt.get("id"): {
+                "sigla": (pt.get("sigla") or "").strip(),
+                "nome": (pt.get("nome") or "").strip(),
+            }
+            for pt in partidos_raw if pt.get("id")
+        }
+
+        filiacoes = get_paginado(
+            f"{BASE_URL}/parlamentares/filiacao/?ordering=-data&page_size=100",
+            max_paginas=5
+        )
+        for f in filiacoes:
+            pid = f.get("parlamentar")
+            if isinstance(pid, dict):
+                pid = pid.get("id")
+            if not pid or pid in mapa:
+                continue
+            pt_id = f.get("partido")
+            if isinstance(pt_id, dict):
+                sigla = (pt_id.get("sigla") or "").strip()
+                nome_pt = (pt_id.get("nome") or "").strip()
+            else:
+                info = partidos_por_id.get(pt_id, {})
+                sigla = info.get("sigla", "")
+                nome_pt = info.get("nome", "")
+            if sigla or nome_pt:
+                mapa[pid] = {"sigla": sigla or "N/I", "nome": nome_pt or sigla or "N/I"}
+    except Exception as e:
+        print(f"Aviso ao mapear partidos: {e}")
+    return mapa
+
+
 def mapear_autores():
-    """No SAPL, projetos ficam vinculados a um 'autor_id' diferente do 'parlamentar_id'."""
     mapa_por_nome = {}
     try:
-        autores = get_paginado(
-            f"{BASE_URL}/base/autor/?page_size=100",
-            max_paginas=10
-        )
+        autores = get_paginado(f"{BASE_URL}/base/autor/?page_size=100", max_paginas=10)
         for a in autores:
             nome = (a.get("nome") or "").strip().lower()
             if nome:
@@ -59,9 +92,10 @@ def mapear_autores():
 
 
 def calcular_presencas(max_sessoes=30):
-    """Calcula a percentagem de presença nas sessões plenárias mais recentes."""
     contagem = {}
     total_sessoes = 0
+    endpoints = ["sessaoplenariapresenca", "presencaordemdia"]
+
     try:
         sessoes = get_paginado(
             f"{BASE_URL}/sessao/sessaoplenaria/?ordering=-data_inicio&page_size={max_sessoes}",
@@ -71,30 +105,32 @@ def calcular_presencas(max_sessoes=30):
             sid = s.get("id")
             if not sid:
                 continue
-            try:
-                resp = requests.get(
-                    f"{BASE_URL}/sessao/sessaoplenariapresenca/?sessao_plenaria={sid}&page_size=100",
-                    headers=HEADERS,
-                    timeout=20
-                )
-                if resp.status_code != 200:
+            presentes_na_sessao = set()
+            for ep in endpoints:
+                try:
+                    resp = requests.get(
+                        f"{BASE_URL}/sessao/{ep}/?sessao_plenaria={sid}&page_size=100",
+                        headers=HEADERS,
+                        timeout=20
+                    )
+                    if resp.status_code != 200:
+                        continue
+                    dados = resp.json()
+                    registros = dados.get("results", dados if isinstance(dados, list) else [])
+                    for r in registros:
+                        pid = r.get("parlamentar")
+                        if isinstance(pid, dict):
+                            pid = pid.get("id")
+                        if pid is not None:
+                            presentes_na_sessao.add(pid)
+                    if presentes_na_sessao:
+                        break
+                except Exception:
                     continue
-                dados = resp.json()
-                registros = dados.get("results", dados if isinstance(dados, list) else [])
-                if not registros:
-                    continue
+            if presentes_na_sessao:
                 total_sessoes += 1
-                presentes_na_sessao = set()
-                for r in registros:
-                    pid = r.get("parlamentar")
-                    if isinstance(pid, dict):
-                        pid = pid.get("id")
-                    if pid is not None:
-                        presentes_na_sessao.add(pid)
                 for pid in presentes_na_sessao:
                     contagem[pid] = contagem.get(pid, 0) + 1
-            except Exception:
-                continue
     except Exception as e:
         print(f"Aviso ao calcular presenças: {e}")
     return contagem, total_sessoes
@@ -142,6 +178,7 @@ def buscar_projetos_do_autor(autor_id, limite_ultimos=5):
 def main():
     print("Buscando vereadores no SAPL de Vilhena...")
     parlamentares = buscar_parlamentares()
+    mapa_partidos = mapear_partidos_atuais()
     mapa_autores = mapear_autores()
 
     print("Calculando presença nas sessões plenárias recentes...")
@@ -155,9 +192,14 @@ def main():
         if not nome:
             continue
 
-        partido = p.get("partido") or "N/I"
-        if isinstance(partido, dict):
-            partido = partido.get("sigla") or partido.get("nome") or "N/I"
+        info_pt = mapa_partidos.get(pid, {})
+        partido_raw = p.get("partido")
+        if isinstance(partido_raw, dict):
+            sigla = partido_raw.get("sigla") or info_pt.get("sigla") or "N/I"
+            nome_partido = partido_raw.get("nome") or info_pt.get("nome") or sigla
+        else:
+            sigla = info_pt.get("sigla") or (str(partido_raw) if partido_raw else "N/I")
+            nome_partido = info_pt.get("nome") or sigla
 
         foto = p.get("fotografia") or ""
         autor_id = (
@@ -171,13 +213,14 @@ def main():
         else:
             presenca_str = "N/D"
 
-        print(f" • {nome} (autor_id={autor_id} | presença={presenca_str})...")
+        print(f" • {nome} ({sigla}) | autor_id={autor_id} | presença={presenca_str}")
         total_projetos, ultimos_projetos = buscar_projetos_do_autor(autor_id)
 
         vereadores.append({
             "id": pid,
             "nome": nome,
-            "partido": partido,
+            "partido": sigla,
+            "partido_nome": nome_partido,
             "foto": foto,
             "total_projetos": total_projetos,
             "presenca": presenca_str,
