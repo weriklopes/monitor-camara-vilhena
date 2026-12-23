@@ -1,5 +1,5 @@
 {
-    "ultima_atualizacao": "22/12/2026 17:51",
+    "ultima_atualizacao": "23/12/2026 17:44",
     "por_vereador": [
         {
             "vereador": "Amanda Areval",
@@ -222,6 +222,12 @@
                     "fonte": "Estadão"
                 },
                 {
+                    "titulo": "Após 7 anos de existência, aldeia indígena de Vilhena recebe poço em vitória para famílias que sofriam com escassez de água - Extraderondonia.com.br",
+                    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1RfLXh5TmxMVjFnb0dZMHlFcng0QlZ5TFVCVWQ3ek1EZTRweFpPcnZuYnlyc3dlRVN5Y3hoOHBYQnlKcXoxM1Z2R3g3b1BIRkpUV1pEWjFlTjBueC1INnE5U1VnTllRRGZUQkYtN0FDSTJxMzdhdzZXQ0UyWTlZMWYwbVFNdE04cXQ5RVhqNUUzbVhEdzM5dS1PYUxUWGxpNzNsQmUxdTdMbnVGVDBWS2lnUzR0dVpRWER2ZWlNV2hQT0dGX1NIR2I4LUYwaFpSWHdDXzdxOV9QeTBYV0ZYRU1jVk1ZLXdsUVd4NjZlUDJCeE0ycHNmZg?oc=5",
+                    "data": "16/11/2026 08:00",
+                    "fonte": "Extraderondonia.com.br"
+                },
+                {
                     "titulo": "Vilhena (RO): veja lista dos vereadores eleitos nas Eleições 2024 - UOL Notícias",
                     "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNamxXa2V3NkhNMFRONm5CaE5PR2xKbloyU2Frck5jWGFBTkhEUllwT0NXdG9aQlJJeEpvQ0JPcW9aQmZqREpndDM1TXNpcV9XdTdXVk1VRUprU0l0cXAyMDZtWTBKbzFxNDFaMGItaHlOMkgza292eHR2MWZfWkVwMnlGYzdxT0Z5cE9TM3VEMFJGenZ2Zkd6NFN0STlZUzZ3N004LXA0dHUxcjMxVFljOW03SGo?oc=5",
                     "data": "06/10/2024 07:00",
@@ -232,12 +238,6 @@
                     "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXRuRVgzZ0Rja3JzcFZRY0NSVkhiM3F3SjlHbFN4YTBnT21TNERKY191bFlkeWpNSDZVdWhKZGNuOUFuanNlUktDN0ZnbEdVV1JJZFZGY1dhbFk4ZENIMTdUQUxTb3pJYVc5TjRmd0JFUUszZHVVMjViNEIxcnlobnlHSXI5WEtaLXpHNHJkMVA5ODJWd0VsNkgwWWs1bTRoUzhPR2lIMTltaDhaTWdicW9JRVlOcHlxUkJheVcxTnVXQjFFaElMdjJ3b3o?oc=5",
                     "data": "07/11/2026 08:00",
                     "fonte": "Expressão Rondônia"
-                },
-                {
-                    "titulo": "Após 7 anos de existência, aldeia indígena de Vilhena recebe poço em vitória para famílias que sofriam com escassez de água - Extraderondonia.com.br",
-                    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1RfLXh5TmxMVjFnb0dZMHlFcng0QlZ5TFVCVWQ3ek1EZTRweFpPcnZuYnlyc3dlRVN5Y3hoOHBYQnlKcXoxM1Z2R3g3b1BIRkpUV1pEWjFlTjBueC1INnE5U1VnTllRRGZUQkYtN0FDSTJxMzdhdzZXQ0UyWTlZMWYwbVFNdE04cXQ5RVhqNUUzbVhEdzM5dS1PYUxUWGxpNzNsQmUxdTdMbnVGVDBWS2lnUzR0dVpRWER2ZWlNV2hQT0dGX1NIR2I4LUYwaFpSWHdDXzdxOV9QeTBYV0ZYRU1jVk1ZLXdsUVd4NjZlUDJCeE0ycHNmZg?oc=5",
-                    "data": "16/11/2026 08:00",
-                    "fonte": "Extraderondonia.com.br"
                 }
             ]
         },
@@ -354,12 +354,6 @@
                     "fonte": "G1"
                 },
                 {
-                    "titulo": "Presidente da Câmara assume Prefeitura de Vilhena - Rondoniagora.com",
-                    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZ0RNajllYXJvem9jX0p2Y0huRDdJZ3RQdkVGRWpEV3VqZEZGeXRjZmdsSi1nQnBsMmJmUWVGT0lWUEpiWncwRS1MMGFrS2hVcFFMTlM1LWc1QlBTc1RDLVVSUlcxTnUzQkxxV3VWR190YUdVZkZZcmZiLUhLMGgybHVkMG9TQkdnM2Y2clZDMXPSAZABQVVfeXFMUExDeXhBdUJSLXZvck9NQ3dMWndBRmtOMW8zZEZjSWQzYUxmQ2N0UEZMb2lDdFBIZml3LVVzeUh3Um9ubG0yYVlBUi1CS0w5N0tHNGJPWEJLRXNKR29QS3V4VkZNWTFVSkJ5TXpscnF6T01tWF9wcUowZDV4V3ZMZTdQME1VN2ZLdGlwZFpZZFFN?oc=5",
-                    "data": "07/07/2022 07:00",
-                    "fonte": "Rondoniagora.com"
-                },
-                {
                     "titulo": "Irregularidades na campanha: prefeito e vice de Vilhena, em RO, perdem mandatos e Justiça determina novas eleições - cenarium",
                     "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOeWlONVFtRUtFekhxT0V0azhvLVNUNHFILUZTRm1WNWVqeDFsekVuNnJSYnZwcG81Z3pIcXMxbW1zYWpHeVM4WVZXcWRNYVh6UHYzX0dJakNVZVJhRnNRYVdfZVMtLU53d090U1A0bXgwX0FLRS0ya2xsdmRfeHdsRkVkd3haSEZMUnAzcW1SQU0yOFpCUU5Nbm5JbVJMOFZCb21GV3VaRGhFLUJzc19RZFhpaW9fNjZVWnRaQ1pjVnNfX1FGM3JtWEdwbXFMUC1RVU5qV2hnSGxrTUU?oc=5",
                     "data": "02/07/2022 07:00",
@@ -370,6 +364,12 @@
                     "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNEg0ci1vWjBUYUtuWHNQemdiek1oSXZ3UXNzNlRZaldXWlEwN01sYjhnR2NHREhRTTUzeU1kNGV4RnJwNzRQLWoyWHNjVzBRdHE2UjR2V2htVy03dkpEUmNub1ZlTnFib2N0dnRFeU1NMzFheFB0Zjd6MzhpaE9VYmQ4RXJxZ2lhWXJjSG94Y3FzLW9HOTBoUy11LU5kVHl2V1JZZG13?oc=5",
                     "data": "23/07/2025 07:00",
                     "fonte": "Folha de Vilhena"
+                },
+                {
+                    "titulo": "Construção civil fomenta desenvolvimento econômico de Vilhena com novos investimentos - Expressão Rondônia",
+                    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUDY1bktJbENMSGRMM3JvLWV0TzFEU3hXOEE5dm9LZU5aTXRURU9MYTFqbllsdTdnUFoyVzFLVDg0QUJZdG9RcWk3eGctUmx3ZFVjdXlDdUgzQzB2WFlnN183dkpMNHJhV0Z4WTVkVFdtSDlRdHhpWHVsa1E0Yl9DMHhuU3Y4R0xxWFJNTjgwcmZ3LVl6ZmhoYm9FejVoZHFybHYwRkxNTnBFaWE5Sm9jdHFhQkRjY01iMTVj?oc=5",
+                    "data": "30/10/2026 07:00",
+                    "fonte": "Expressão Rondônia"
                 }
             ]
         },
