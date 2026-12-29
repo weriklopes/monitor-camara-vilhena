@@ -1,5 +1,5 @@
 {
-    "ultima_atualizacao": "28/12/2026 21:23",
+    "ultima_atualizacao": "29/12/2026 18:31",
     "por_vereador": [
         {
             "vereador": "Amanda Areval",
@@ -72,9 +72,9 @@
                     "fonte": "Estadão"
                 },
                 {
-                    "titulo": "VÍDEO: Prefeito e vereador de Vilhena, RO, se envolvem em briga na frente de quase 100 estudantes - G1",
-                    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPaklnMTc3eGRXZjJTT0xDUzgxdC1jbWQ2Vi1zQjNQYVcyU1F3MnA0SEFvaDBaV05kcDNGZjM3U0NwWG1FbTRYSFVDcWRnTkpvOGtJZTJHdzZ3S0FjUEV0Sk5abzFyaVQ5RFJMOHZsX2J4M080djJQNXI4M1c5VXpINXVtV01iUFUxd252emsxMmU2cnd4UVB6aTVNSVpVZkZ0aDF5ZWh5YjliQWU1TDdiTHQ0eXNxTUJuRmhORE5vMUFhT0dGcEZuVUh6SXEzYXJYS0JqN0ZqTl90d3RtZ1YtUGtScTBKZU3SAfYBQVVfeXFMTkcxMVRabWlOVnR6NXV0dHB3TGQ5WUxXeGdndVU2VzFhT2cyWGpHNmlXQ1ppZGxSdHhwUHhmYlFydTh1MFd2WFktd3lRMjJDX3lGWVVHRllHQWpkMzN4cy1xR3V2R1ozcTV3ODdfSXJlTUFWYXdhTlF4NlpDelc0cjVwTFZROEJQRFJHc1lqVGo0ZmgzMUIyXzd1cDNLZVBNR2dyRndRdExfMmhlYlc0SzhrX1dTMEQzZVlva1p0ZWE1cVZlcU56UXljbG9xU2NLSVhBNENVUFllY2xmZ2NmdGQ1cTM4RTJidm82WmVkSFBnMTF0RWdR?oc=5",
-                    "data": "06/09/2022 07:00",
+                    "titulo": "Eleições 2024 em Vilhena (RO): veja os candidatos a prefeito e a vereador - G1",
+                    "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQWU5TaXctSTFfdGZRYnRmN1ExQTRKQXliTmh2SktCbkU4UmNJS25vXy1ZQ3ZUTy1TXzhCWDM0QU1jVlhEb05QVVp5a3prMDR4WkljbUxoN29kTVVKNnlNa1JsZ3VtZlhjbE8wREdZWTZKWEVxcGpEamNZNjBkbV9XdHpzY3Bmb05ZQXNPcXUtNERfU0FIRHVqZUM1ZFk2TThfdER5Um54TmRrcXh0dklWVTc1OFVrRmtoSzIxc2ZKZ2FuekNTSTJ3ZzFDM3o3alNXNFJGWUI3VDBuZ9IB6AFBVV95cUxPVkVEbmIxRWFtdzVQWHNnTTlNX2R4VzJJOFNmYzRfR2V4MmhSVmFlRXJTRm10elBQSGV1eXJfc2xaXzhzb1VqdV9wZXp1cl9uZ29YbGUzQk50R3FxUno4dmJfNGRwYThMUkw2eTZ4SWtESHpsLUs5amdqVlZjVnhmZVB5ZldWdEtGZjlJbS1jXzBkUm9XdFVwelUwaDJKLW5zZ2FEa1Z4U2RDT3JyVGpnc3hEYVdPTzhXblpVNmNfaWRCcGxDYzJNYWNXenZsWURfLTJmczNaUlZOX3hyRDBIbFFYQ25aZWw2?oc=5",
+                    "data": "16/08/2024 07:00",
                     "fonte": "G1"
                 },
                 {
@@ -123,33 +123,8 @@
         },
         {
             "vereador": "Dhonatan Pagani",
-            "total": 4,
-            "noticias": [
-                {
-                    "titulo": "Dhonatan Pagani Candidato a Deputado Federal em Rondônia nas eleições 2026 - G1",
-                    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOdUt0VDQ1Y19nbV9oQVk2QkhsR0M2U1dRaW1sb2ZlYTZNakNNUzBIZEtGekNrOHBOeklhYklndjRpdW1XbVR2LTNFMWZOLXRsaFdjcUt3ajRENkd5aXRGb0JjUXh2MzJiR2llQlJaZnpISzd5ekx6a0lIV2YzWUVDSHhWZ2lkZDI5ZXJUUVhteEpKbHEzWHdRZTVwLWtuUVZVa05tdHVKbnI?oc=5",
-                    "data": "23/10/2026 07:00",
-                    "fonte": "G1"
-                },
-                {
-                    "titulo": "Dhonatan Pagani 2021 (PODE): candidato a Deputado Federal por RO - Gazeta do Povo",
-                    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQOFJuVEJUTm9pcXppbW9YM3h2TTBtNnhvb1FqdWRCZTlWTmpHcW1tbk1MSGZzYXFTWko5TU5jc3dMN3I3QUNXdC1uaEp5b1BfTENUTWI0ZTkyc2RCemdKN2lDMFU1MVA4RWxfWWdJVlVwZDVyaXZNdkU0RlQyLUh5RUFZTmV2ZVJjd1d5cWItc3ZndDgzZHJHaHNRTkpIYy1DN0t1d0NR?oc=5",
-                    "data": "05/09/2026 14:06",
-                    "fonte": "Gazeta do Povo"
-                },
-                {
-                    "titulo": "DHONATAN PAGANI - CNN Brasil",
-                    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPSDQ2SVUzaUhvQ3RkeDlodW94U3NGOGZVOFZjZ0QtRC1hQTZwbm5sZDdOSEtNZ0tiOUV5b3g0M1FyM20wWXd1Z3VtbkkwdzRyT3dfM3RDR04xV3pkM1pkZF9INEpXQVNfcFpOM29FcGpOTld6X2RjQ3Jxa1ktSXJtaUFjVWNGUTZRUzdpdmlCNnphcDBRcHA3aEd5aGlDZWFYT2c?oc=5",
-                    "data": "22/09/2026 23:36",
-                    "fonte": "CNN Brasil"
-                },
-                {
-                    "titulo": "Dhonatan Pagani: vereador que sumiu de Vilhena agora quer ser deputado federal - Painel Político",
-                    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQaWFuemc1YVNVd090Z1lhRHpGLUMzenlvUlI0S3VzX2Rqc19xZEx4QzBLTE9fYzZiQy1meDhrSDNtdXE3UGNNMnpfd2t6dUZVc0VKZjVIZGdUODVHSjhDMW9oM2RPNHd6NW55YlBCUHVPVDBDY2FzRVRKRTZVODgxdlF0bWxkamZ1eC15N2FhS1ZidEZqMi1hbV9yc0JPMWVSX0x2b04yQQ?oc=5",
-                    "data": "20/08/2026 07:00",
-                    "fonte": "Painel Político"
-                }
-            ]
+            "total": 0,
+            "noticias": []
         },
         {
             "vereador": "Dr. Celso",
@@ -162,6 +137,12 @@
                     "fonte": "Extraderondonia.com.br"
                 },
                 {
+                    "titulo": "Dr Celso 22222 vereador eleito de Vilhena em 2024. Biografia e Proposta - O Tempo",
+                    "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOa3NJN2tDV0FPTlFkRFZqTUxXNHNUNTFlU05lZ1d2ZmFSQVA5VUNMOTBMZ3MzS2hFOTY0dFJ6NVI3NEtNU3JPMUVudURwZnM3LThFejQ0N2YtanV2QkJRUTVqSnNSS3ZYVjdkaVJEQzB0UFByTlVrSTgzVDktYi1ZTVhLdGR4aWFhRkNieVoteTJ3bkRxNHc?oc=5",
+                    "data": "17/09/2024 00:25",
+                    "fonte": "O Tempo"
+                },
+                {
                     "titulo": "Fazenda OCB Abre 250 Vagas de Emprego em Vilhena; Dr. Celso Machado Convoca Trabalhadores - Folha de Vilhena",
                     "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQODFxUFBrZUlXZkJsZ3hHYkhaYmx2cmpCa1pycm05WUdETU1PWUJ6Ykg0ZTZ1VWp4U2E1RzhyZ01HT2tlaF84emdsRlVSLVRPOVZMZjlGMVEteHJlWC1zajh1TjU4bmJfbkRyTnR6ZHptRzU0UV9NSGxza1dPR2RSUTRjXzRRMm1SNGptMTQtUnF5Q0pTVVdsaV8yQWZybUw4M3Uxdk5ORzk1UnhNaGVUdGZuOEtMem82dERMTVl3OEdVVXhfVDNjMg?oc=5",
                     "data": "22/02/2026 08:00",
@@ -172,12 +153,6 @@
                     "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYzNGaWRSQXBBN2ZFNWtXM0E1ck1Wd0RxRDVPMTVId0Q3aWxfbGRac1N6RXRHZHEtaWVDT1BtSHYxeUtwRWNQUENfVVRGbjhyNVVGUjZfdFd2SEFFM21va2JncHVwaFpZTXF2M3BZeDVORkJVam0wam92V0hRRVU0WjN6NFhPbXo0RmM0cENxVVdUS1RHR2JoZ0RwZ2VsTVlpQUNRZHBieVE?oc=5",
                     "data": "07/10/2024 06:32",
                     "fonte": "Estadão"
-                },
-                {
-                    "titulo": "Vilhena (RO): veja lista dos vereadores eleitos nas Eleições 2024 - UOL Notícias",
-                    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNamxXa2V3NkhNMFRONm5CaE5PR2xKbloyU2Frck5jWGFBTkhEUllwT0NXdG9aQlJJeEpvQ0JPcW9aQmZqREpndDM1TXNpcV9XdTdXVk1VRUprU0l0cXAyMDZtWTBKbzFxNDFaMGItaHlOMkgza292eHR2MWZfWkVwMnlGYzdxT0Z5cE9TM3VEMFJGenZ2Zkd6NFN0STlZUzZ3N004LXA0dHUxcjMxVFljOW03SGo?oc=5",
-                    "data": "06/10/2024 07:00",
-                    "fonte": "UOL Notícias"
                 }
             ]
         },
@@ -228,16 +203,16 @@
                     "fonte": "UOL Notícias"
                 },
                 {
+                    "titulo": "16 atletas de Vilhena e Rondônia estão no 25° Torneio Nacional de Ginástica Rítmica, em Aparecida (SP) - Expressão Rondônia",
+                    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXRuRVgzZ0Rja3JzcFZRY0NSVkhiM3F3SjlHbFN4YTBnT21TNERKY191bFlkeWpNSDZVdWhKZGNuOUFuanNlUktDN0ZnbEdVV1JJZFZGY1dhbFk4ZENIMTdUQUxTb3pJYVc5TjRmd0JFUUszZHVVMjViNEIxcnlobnlHSXI5WEtaLXpHNHJkMVA5ODJWd0VsNkgwWWs1bTRoUzhPR2lIMTltaDhaTWdicW9JRVlOcHlxUkJheVcxTnVXQjFFaElMdjJ3b3o?oc=5",
+                    "data": "08/11/2026 08:00",
+                    "fonte": "Expressão Rondônia"
+                },
+                {
                     "titulo": "Após 7 anos de existência, aldeia indígena de Vilhena recebe poço em vitória para famílias que sofriam com escassez de água - Extraderondonia.com.br",
                     "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOV1RfLXh5TmxMVjFnb0dZMHlFcng0QlZ5TFVCVWQ3ek1EZTRweFpPcnZuYnlyc3dlRVN5Y3hoOHBYQnlKcXoxM1Z2R3g3b1BIRkpUV1pEWjFlTjBueC1INnE5U1VnTllRRGZUQkYtN0FDSTJxMzdhdzZXQ0UyWTlZMWYwbVFNdE04cXQ5RVhqNUUzbVhEdzM5dS1PYUxUWGxpNzNsQmUxdTdMbnVGVDBWS2lnUzR0dVpRWER2ZWlNV2hQT0dGX1NIR2I4LUYwaFpSWHdDXzdxOV9QeTBYV0ZYRU1jVk1ZLXdsUVd4NjZlUDJCeE0ycHNmZg?oc=5",
                     "data": "16/11/2026 08:00",
                     "fonte": "Extraderondonia.com.br"
-                },
-                {
-                    "titulo": "16 atletas de Vilhena e Rondônia estão no 25° Torneio Nacional de Ginástica Rítmica, em Aparecida (SP) - Expressão Rondônia",
-                    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNXRuRVgzZ0Rja3JzcFZRY0NSVkhiM3F3SjlHbFN4YTBnT21TNERKY191bFlkeWpNSDZVdWhKZGNuOUFuanNlUktDN0ZnbEdVV1JJZFZGY1dhbFk4ZENIMTdUQUxTb3pJYVc5TjRmd0JFUUszZHVVMjViNEIxcnlobnlHSXI5WEtaLXpHNHJkMVA5ODJWd0VsNkgwWWs1bTRoUzhPR2lIMTltaDhaTWdicW9JRVlOcHlxUkJheVcxTnVXQjFFaElMdjJ3b3o?oc=5",
-                    "data": "07/11/2026 08:00",
-                    "fonte": "Expressão Rondônia"
                 }
             ]
         },
@@ -333,15 +308,8 @@
         },
         {
             "vereador": "Professora Vivian Repessold",
-            "total": 1,
-            "noticias": [
-                {
-                    "titulo": "A tradicional copa AVV segue superando as expectativas - Tudo Rondônia",
-                    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQkJqZXRJWlMzeEpsakZDVDlGTVNGbDdFMFVZbW5obU9FQ1QxM0tUeUFPY2ZSYlF4QVVxd2c5RmxwRXJCYjd6S0t3NXFJaTRvWWxxX2kzX2lZQi1yd0Q3UDNQelBaVDUtdDJmVmpIYWRDQ0ZzOHZlZXN5aEpsUnhTbXdZNExHV243cFpHNllYbzVQVkNYSDRDa3dqT081anFPQTlHaVV6VVA?oc=5",
-                    "data": "14/05/2024 07:00",
-                    "fonte": "Tudo Rondônia"
-                }
-            ]
+            "total": 0,
+            "noticias": []
         },
         {
             "vereador": "Ronildo Macedo",
