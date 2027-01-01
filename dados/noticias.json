@@ -1,5 +1,5 @@
 {
-    "ultima_atualizacao": "31/12/2026 18:24",
+    "ultima_atualizacao": "01/01/2027 18:44",
     "por_vereador": [
         {
             "vereador": "Amanda Areval",
@@ -36,6 +36,12 @@
             "total": 4,
             "noticias": [
                 {
+                    "titulo": "Anderson Motorista participa de articulação para melhorar atendimentos de saúde na Associação União da Vitória - Folha de Vilhena",
+                    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNQTZ5Wmp5Zm5UM2xUakt0bExHNmJvMGV0Z1JwanZMc2dqc2p2UUE0alRzZzlVVVpDbDlETy14WmptaXpoNF9wVVdWcnBZYWI5OWdyMllFTXRFTlFwQW0yM0cydGhhaWktSDJyb05uVXM2YURlN3JHVXhLWlZVY00tbHlZZDR2czhfZWxxV3RRd3pZa3otZXQyU2FzZzJuOGduZFQ1dTNVTzZuT25FMmVlYlNfQUE0NVFNcG5PUHpZZ0YyRHNQRmpaUVc1clJoYlppZU5HazkwZFJXSzRmRzk0R2ZXQ2UtTzA?oc=5",
+                    "data": "17/12/2026 19:33",
+                    "fonte": "Folha de Vilhena"
+                },
+                {
                     "titulo": "Anderson Motorista: perfil e propostas nas Eleições 2024 - Estadão",
                     "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbkRpeHI0eVdqTnF4Q0tNVUIxZVZqZ0JPdWVKRklfNms5QW1RVWlPRF9CN2tzcEtFVlpDTmcxZXJpOFM3TU1TdXV1SGRubmEyTTM4S3BjTnBFc084WGFTLVlQR1RibTYxYktfSEl1el80Z1Q4NV82MEF0enhjNTBLNjEyOG9FbnI4eExuekRDTlNHVW1obUljeGhnM0x0UDlEcWxQUGY5blRPUQ?oc=5",
                     "data": "27/09/2024 07:33",
@@ -52,12 +58,6 @@
                     "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeG9Ld0t6SkdjemJSUjM1SFVwaHY3aHJ1WlZJU2NlMTZKQ0VTZVNMbjhDTkR2MDBmYlNfMXNxVHR1Yk1YZWF1VFBRbDVFM2llUW9tbElUMi1fR2xlT0V0VE5DSWUzVDVtZzNjZXRiakNRREdiTmNWbVJmRjJEOXRpanJCNFhta1lkdlVneTU1ZWZkQktRMGtJcGI2LUkxcjV1ZHFuNGdBc3FNb0U5T3U0YXpKQnVLNEpNWFZHTVlmUVYtRWQ1Qks3Y1ZRNXZCWTlJeUs3V21iakJCaHgyMnp5NWtkOGNGVHhxMllZek1WZWZEZw?oc=5",
                     "data": "03/09/2026 07:00",
                     "fonte": "Extraderondonia.com.br"
-                },
-                {
-                    "titulo": "Vilhena (RO): veja lista de vereadores eleitos na cidade - Estadão",
-                    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNV0VOZS1NUEVDMkxuX09XQ1lWSGxWckFJaEI2R0hkT0ZodzVnNGgxc0NCdzhYVGRjQnFYeXBPX25ERUh0cU1wSFVZX1B0T3ZNU0dNd2lHYkNBX3g3VmZvMHdRbElwZXpNVkJ3cGpaZHdFcUdwN1dQbjJhdWxESlR1bFFRa1FCalhrVy1oaVJ30gGTAUFVX3lxTFA1QjFKV1IzQnJyblkyZ2t6S2RBNFdjZXY3YWNnNVUzV29WMDlkTFphZnBFQzd1dUxMa0swc3A5QlExUmZNY25lZGN1a0g0ak93ck5Vel9rWDJUbDNBNGFlNXBic3F6UkZ2U25FV0NyTFZvd0FVb3FsdWxESmFMbnJFa2x1b1pIak96SDVGYzU1YTZvcw?oc=5",
-                    "data": "06/10/2024 07:00",
-                    "fonte": "Estadão"
                 }
             ]
         },
@@ -243,7 +243,7 @@
         },
         {
             "vereador": "Nica Cabo João",
-            "total": 4,
+            "total": 3,
             "noticias": [
                 {
                     "titulo": "Eleições 2020: Veja quem são os vereadores eleitos em Vilhena, RO - G1",
@@ -256,12 +256,6 @@
                     "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNeEdKejNoYU40SXNmZFdlRER2Qm8xQXVHVGN0RFo5NHY2al8zYVlIb2RhMHh1LU9MbGJEb1VzNDE3QldrQXkzLXlCYUk5ckFudEFwSGZZYnVxVm9Db21mTnd3amplUnVUNEpleVRpcEJSRmVBZnZHMVRuVlloQWdzRDl5aEFUa3QxVUxzcGJFVnJGdjVzS05NRk93MmtPVXg4OU1YVXNyTC1VdFg4YTllWkVod19vTEhSakQ3dHNGZHg2WURGRHRRWVU0bTd0QTJOMGpaODRLakhmS2RjSWgzM29EcmNXWFhVN190YWI4VHFtZ1JyUVhmODJhajVmT2ZtemsybGFSUS0?oc=5",
                     "data": "02/01/2023 08:00",
                     "fonte": "Tudo Rondônia"
-                },
-                {
-                    "titulo": "Após reforma e ampliação, UBS no Setor 12 em Vilhena é reinaugurada e recebe nome que homenageia médico - Rondônia Dinâmica",
-                    "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZmV2WURXQU4wYVVBOEVtWVptYXY3MVZsNW13b0Z4V1pVNWRtOTdqalB0VUt0STdrMGExdVNUUWpScUVHQkhTVjlVYmF0bUJPQ3Jwa1lQNldMdENpTEJLN3JIZk9GVGJLUUsyUlhra0ctaEs0LUg3dDA2aW1sWUw4Y19sVzJnY0trU3NVTjNLY1ZqTHRQZkdOZ0ZJbnpEV0k1NmM0SEZOMEpuRHRTUGxSalo4b2hNSDY1UkUzYldMYjlDY1BOUDA2SDVDUW9HU3MzbFdXNmRUcjBtTDVHQlBnTmdMMzlzZHdYVkZjekg1TWRjbU9lX1VySA?oc=5",
-                    "data": "16/01/2024 08:00",
-                    "fonte": "Rondônia Dinâmica"
                 },
                 {
                     "titulo": "Minha Casa, Minha Vida: Vilhena é contemplada com 150 residências de programa federal, veja localização do empreendimento - Folha do Sul",
@@ -288,15 +282,15 @@
                     "fonte": "Extraderondonia.com.br"
                 },
                 {
-                    "titulo": "Futura Mesa Diretora da Câmara promete independência, transparência e diálogo em Vilhena - Extraderondonia.com.br",
-                    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNRjlXWDB5RXR6bUxncVphQTNlb3h2S1pxLVBxd2dSODhKUE5uNThkWkZPTXdxWGxPMVlKQ1g4VEVvcWVUdU5VdjVmamxXM0ItMXNqV2hlcTVreWctb1QzaWZmb1Bad2trY1UwZnlBLXlEV2RWZlY0YUI2dkxpeVVsbnVvZ2R5RXpRVWtiVVZpV19hVU9JLV91QVV1OHY4VFlMZkdNQ2lXOXRkQ1NLQ1pSUXpvNDFfQjlFdkNCQWFHUnFMY1NxVWhfdUFR?oc=5",
-                    "data": "26/10/2026 07:00",
-                    "fonte": "Extraderondonia.com.br"
+                    "titulo": "Maioria dos vereadores de Vilhena trabalhou para candidatos a estadual de outras cidades; veja com quem foi cada um deles - Folha do Sul",
+                    "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOEFoajUtbE5KbnNnUEhxQi1JYUtxajQ5djNad0hTMDVQY2UtU3RJWnFGWFFJdlpTYjJxQ2JYdGh0YWZncldKZVJVUS1vdmpuRUFiT0F1SU0yR3h1VzBvcnBPQXh5Tjc5ODg0WXIyNWJ5THZXUmZlUnUzcTRnck5HSF9fTkJaY0xVcjJ3N1ZhWFAtTWFGVk96OUoxUmxoekR5QWdUZjRJdUdmbkF3aEZFTk0zcnZEVkM5c3YyWXFqdkxYLTlaWnFvM0hOLXp5TXF1bDJ0RU5FMHQ0MElIaTJZRDN3c19SVGM?oc=5",
+                    "data": "05/10/2026 07:00",
+                    "fonte": "Folha do Sul"
                 },
                 {
-                    "titulo": "Vilhena celebra 7 de Setembro com desfile cívico, emoção dos estudantes e premiações culturais - Rondônia em pauta",
-                    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxORUJIcGl1YkMwRXVNSS1aQmx2QlhuajhGeGRxNmZnekhZSDVobF9zdDh3dTZOM2Z3Y2l2N1VqSV9LUTlzMng1Tjc1QmpIWjU4TVVxQzhic2FfcXNXRy1GUWZid0diQkJXV2dOcEZWUTZWZUVLa1RmRWUyc2RJRkNYMVdsZU5UVFF5aENDNGdzV0txYjNfcUJldHZiZF84SWdqcy1HcGFJeXhua0ZlMkUwNVdfQ2NTMUk3cm1hNGFic1BrVFk?oc=5",
-                    "data": "08/09/2025 07:00",
+                    "titulo": "Câmara de Vilhena elege Mesa Diretora para o biênio 2027/2028 - Rondônia em pauta",
+                    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdlRnZVlJUDB5dW1ydDBsbVp3MjFPTUt4eFFpQ21LMVVzZ2hWVHU4djBkLXc4emQ5V3JGSVdzbDJKZkVwMTNpMmhfV1U5WTJSclFCZ3lqbHNuUUwtTGpzSUV1NXNLS25Ednp4RG43VmtETm9icjhPYjlnVTM3Snc5NGZXTnRVc3JhN1pJdWg0b2F5TDQyY2N1cQ?oc=5",
+                    "data": "06/10/2026 07:00",
                     "fonte": "Rondônia em pauta"
                 }
             ]
@@ -431,12 +425,6 @@
             "total": 4,
             "noticias": [
                 {
-                    "titulo": "CONSCIENTIZAÇÃO: véspera de Natal reacende debate sobre fogos barulhentos proibidos por leis e autor de projeto lembra acidente fatal em Vilhena - Extraderondonia.com.br",
-                    "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOQ2FiUFBkYjlXb0Z3OGZGdm9PejFUZklCQlpvZW9DOVRSYkNXUDZsd0R2clk2MWFiQWFqVUc1S0xLalMtTzNodHVibGVqN3hJMzBwb01fMkJPNFludWxPaXZGRDNiMjhGd0dOQ1h0R0lDY0hVbmdWdjk5YXdHMnk3bkJUSlZ0cXE5N2NxN2I2c0FnN2JFOWItSjlmYThvZmlVYkE5QjZvcG00VzIzSjVJaHNKN05LeWZpVVZwcXpzZnR1ZWZkQ1RaYVc4eS1mcXFpOGI1cFh5b3VRV3RfU0ZuM3RHNlg5MHU0TWtJZEZFVExkdnJZTmU1aF9xM2RMR0lXY3JoTGRTN3ZMUU44aU5mcWU2RTQ?oc=5",
-                    "data": "24/12/2026 13:09",
-                    "fonte": "Extraderondonia.com.br"
-                },
-                {
                     "titulo": "ONG O Caminho transforma vidas em Vilhena com atividades educacionais e atendimento odontológico - Rondônia em pauta",
                     "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQR2xFR3pnNWVkTlQwVlRYUGVFb1c1Wm5vcWpCMmFhdFJZd0VoSlVhWFVUTlVLSklxdGZNSG8tYkhuYmN0RlptbFY5ZzR1dVhES29yWjMyZk1ZSFh3dG1jVTkyenJRNERRdnBIV2xrbXhteHVxR0QyVFNFeHBZcjVsbm5EY2pINEhNSjlVTnR1R1laaWYyWFdvSmltY1dZTEZtZXgxZ3ROZ3F4OVBXTk5VVFVZUGhSUVRieDRPQ1lFRUoxNllNV1VR?oc=5",
                     "data": "16/04/2025 07:00",
@@ -453,6 +441,12 @@
                     "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOc05hQzRoMjVjdkRSbHpQdm5vYXVuY0FMU2xsTlV6NkM4LWRCeS1FbExfNlB2VVZYcXlFa3c0aW9jM1lVbjdwNFBMbXpoc3VlbDAtTC1iT3BuRDQ1cXVlMV9EeUxHclYtYy1NYUZWSzZFY2FHOXlOQmZKSzVlSjhXZ0I0TE4wM2t5TmoxVzBlS1FwOEh1Y2hWZ3R3?oc=5",
                     "data": "14/12/2022 08:00",
                     "fonte": "Rondônia em pauta"
+                },
+                {
+                    "titulo": "Centro de Convivência da Criança em Vilhena inicia atividades de 2024 - Rondônia Dinâmica",
+                    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNjZPNGY4bXJ3NEtKV3NuT3dYWWNCQlJpektSN1hKS3JVQm1IekpMTzM5OXB6SnpneTdlMmltNDY5R3hFNC1lVFFaOXpfZEx2RXFGdkRpaU9lVlZnNmJQeHRBd3pfYmdBZndWMVRrNUQ5TE9zZW1rS0pLWW9DdEc4WWZ4ZzRmNE1fSmhMRFF3RmlSS1VQOGZlRnBOdklmNm1iM0VBblhsMjB5MUtEQkR1NmlpZlpkUHRMSkpiTnNjV1k4bWdWOFE5X1RDN08?oc=5",
+                    "data": "06/03/2024 08:00",
+                    "fonte": "Rondônia Dinâmica"
                 }
             ]
         },
@@ -473,16 +467,16 @@
                     "fonte": "G1"
                 },
                 {
-                    "titulo": "SEM BAIRRISMO: vereadores de Vilhena revelam apoios e priorizam candidatos de outras cidades de RO; veja justificativas - Extraderondonia.com.br",
-                    "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNeG9Ld0t6SkdjemJSUjM1SFVwaHY3aHJ1WlZJU2NlMTZKQ0VTZVNMbjhDTkR2MDBmYlNfMXNxVHR1Yk1YZWF1VFBRbDVFM2llUW9tbElUMi1fR2xlT0V0VE5DSWUzVDVtZzNjZXRiakNRREdiTmNWbVJmRjJEOXRpanJCNFhta1lkdlVneTU1ZWZkQktRMGtJcGI2LUkxcjV1ZHFuNGdBc3FNb0U5T3U0YXpKQnVLNEpNWFZHTVlmUVYtRWQ1Qks3Y1ZRNXZCWTlJeUs3V21iakJCaHgyMnp5NWtkOGNGVHhxMllZek1WZWZEZw?oc=5",
-                    "data": "03/09/2026 07:00",
-                    "fonte": "Extraderondonia.com.br"
-                },
-                {
                     "titulo": "Lei que anistia grilagem pode ter propiciado novo Massacre no Campo de Rondônia - Comissão Pastoral da Terra - CPT",
                     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9vZnk1bUZJVjFwbVZMYzY1blZDRXlYMDExVGdWTk1MNThqNVB3TjhoRE9wMTVBcVY0SUZBTDUybHZxdkhwZHFjckhnck1BenowaHdTRGQwQjBiWHNZMkR2UDVQcnR3ankxYTNpaWFsVXFJdVk?oc=5",
                     "data": "26/06/2025 07:00",
                     "fonte": "Comissão Pastoral da Terra - CPT"
+                },
+                {
+                    "titulo": "Polícia cumpre mandados em sítio onde assessor de vereador foi encontrado morto em RO - G1",
+                    "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNYXVzMUU0b2c5RWRaMDFLUC1BOWV4STd4U25qNjd0SE5qVnZyR0tiemVvZnNSUjBaUXp3Y0U1UHFReVpFb1k3eWNLc3hvem5xRElMOFZRTDVQYXQ3b0dGekZJY0FVMjc4N3F4MXFzdFphaWp2U2dpbzY0RFJXUVVzbFE4ak1aa2Y1ZjhMaEwxVEF1Z3VHelk1Vm5SWGtiUVhfVS1RWm01aVBqMkVtb3c1SjUyOU5rN3VHSzlzb29BeWNfdG1aS01RRE56Tzc5UXlDNGV2R3JDTGRwWFHSAeoBQVVfeXFMT0dVVFhHOWJhMUpnTXlBQ0U5S3liWlIzaGUtUnBOSmVFSElJVzhCT2dhbjJ2YnFmdUpWZnZ0R1YzUWRIUjliT3BpNVMtX2N6SVFEMW1aSXVXZF9ib1IzalgyeEJqanFQd3pfWGx2UkVwVTdtNzNjRGlPcjdobTBXMlRKZGpqVUFGQmdwUVU0aG4tZmxQX3hRZDdscXBHRkdYaHBsZVJxTE4ycUxlZU1VS2dsN1dRTTJMZk5tSTJRSm1pYTVTYTF2MmFqaFZVaTRrMFlFNzZiVU8wV3FOYmRMVGFfMDJnS3djdVB3?oc=5",
+                    "data": "23/07/2025 07:00",
+                    "fonte": "G1"
                 }
             ]
         },
@@ -520,16 +514,16 @@
                     "fonte": "Instagram"
                 },
                 {
+                    "titulo": "Vereador Tabalipa presta homenagem ao pioneiro Marco Túlio Costa Teodoro com nome de rua - VILHENA NOTÍCIAS -",
+                    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWEdxWjBwSnNYX0o3anVjOVFiZEtRblN0TWs3QVVNRXhqZEN0ZVQ1SjVRYnMtMHo2ZU1PQWVnZ0V4Z00ySUE3M0d0Qm9VWHl4MFJrSjRKQ3F6RU5wR2hWVFlCVlBGWTBSXzBhVTBlbW0yX2hEQlU4UFpVdmItMXBUNlhQMTNNNWtuVGdpQmF5TTB4V2tla0Y0NTh3VmRvcHNaQzFqdXdRU0Rha3ZFV2dvRFNvWHVzRDhHSF9EYVNubkhqdVNjekpkRGdnTTZ0cHM?oc=5",
+                    "data": "13/10/2020 07:00",
+                    "fonte": "VILHENA NOTÍCIAS -"
+                },
+                {
                     "titulo": "VÍDEO: Vilhena começa a retirar carros abandonados das vias públicas - Extraderondonia.com.br",
                     "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNb3gxOEtQVHZNMWFyUHlFUnE3eW12b0Jhd0ZYdzl5aHVHbG41ODFJX3NjMXNGazl0MFdGX3VTNUlpWmZZQkJrcnJfWFM5a0N5OHVqOUY1U25QeGtQbXN6cDZGS0V2VmdDWFNGVGx4TzBoMFhZZjc1UnNQdHA2ZERVUzZ3NElWUkRXMnlGZFJQdFNFMmtRNEk4bWZGbURaMXZoUmJqdEJtZmoxMGVVY1U0?oc=5",
                     "data": "29/09/2026 07:00",
                     "fonte": "Extraderondonia.com.br"
-                },
-                {
-                    "titulo": "Vereador Wilson Tabalipa pede obras de revitalização e adaptação à acessibilidade no Ginásio Jorge Teixeira - VILHENA NOTÍCIAS -",
-                    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZjd5c3N0eEU2bGkxeEpZZ29HNzJOT082VjBCSkd3QUpKM1Y0RWd5TGlmZklia2JkOXd6RFBmbmppMU5WVWlwWC1nVElhNXZXNVk4MERVSFpxYWdVYnh4Z29KbzQ4eWllOEU5alE2V1Nlb281NGZlNE9qRFZybUZ1UmhEdG04cmdmLWptdFNib2xJMGZYa2FUaFBjSXBTVEYxRDViVmdqMURBbng3d0Q3N3lGcnhHazZzeVpqeDNlN1pFRFlzM2M3Y1R4OTVvdkg1NVlsSjFac3NLTE5mUllXUUhBSXRDdEJM?oc=5",
-                    "data": "04/07/2019 07:00",
-                    "fonte": "VILHENA NOTÍCIAS -"
                 },
                 {
                     "titulo": "Confira os vereadores eleitos em Vilhena - Folha de Vilhena",
